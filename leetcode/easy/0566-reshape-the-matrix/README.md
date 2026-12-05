@@ -46,8 +46,8 @@ Output: [[1,2],[3,4]]
 
 **Language:** C++  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 14.9 MB (beats 95.28%)  
-**Submitted:** 2026-12-05T18:18:41.903Z  
+**Memory:** 15 MB (beats 80.03%)  
+**Submitted:** 2026-12-05T18:18:54.224Z  
 
 ```cpp
 class Solution {
